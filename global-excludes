@@ -22,3 +22,5 @@
 
 # Personal files
 *.czr-private
+
+**/.claude/settings.local.json
