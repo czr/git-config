@@ -8,6 +8,9 @@
     losd = log --graph --decorate --simplify-by-decoration --oneline --all
     lop = log -p
 
+    ci = commit
+    fixup = commit --fixup
+
     co = checkout
     cob = checkout -b
 
